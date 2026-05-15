@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c8achewuij3i3"]
+
+[ext_resource type="Script" uid="uid://bq44caihv3e5s" path="res://game_components/skills/fire_bolt.gd" id="1_bsgun"]
+[ext_resource type="PackedScene" uid="uid://dxjevoitas57u" path="res://scene/skills/fireBolt/fire_bolt_explotion.tscn" id="2_a2olh"]
+[ext_resource type="Texture2D" uid="uid://db2m3ilqughqw" path="res://art/图标/timer_100.png" id="3_n5wvu"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_fa3fe"]
+radius = 33.13608
+
+[node name="fireBolt" type="Area2D" unique_id=1933307642]
+script = ExtResource("1_bsgun")
+explosion_scene = ExtResource("2_a2olh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=347959829]
+modulate = Color(0.89626974, 0, 0.13909894, 1)
+texture = ExtResource("3_n5wvu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=212193657]
+shape = SubResource("CircleShape2D_fa3fe")

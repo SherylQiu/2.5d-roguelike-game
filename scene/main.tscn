@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://pqb6bil5eik0"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_no8bm"]
+font_size = 30
+font_color = Color(0, 0, 0, 1)
+
+[node name="Main" type="Node2D" unique_id=1841267025]
+
+[node name="MainMenu" type="Node2D" parent="." unique_id=575475642]
+
+[node name="ColorRect" type="ColorRect" parent="MainMenu" unique_id=111907933]
+offset_left = 508.0
+offset_top = 254.0
+offset_right = 718.0
+offset_bottom = 339.0
+
+[node name="Label" type="Label" parent="MainMenu/ColorRect" unique_id=1286963370]
+layout_mode = 0
+offset_right = 210.0
+offset_bottom = 84.0
+text = "Start game"
+label_settings = SubResource("LabelSettings_no8bm")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="MainMenu/ColorRect" unique_id=392579694]
+layout_mode = 0
+offset_right = 210.0
+offset_bottom = 85.0
